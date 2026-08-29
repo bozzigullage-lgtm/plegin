@@ -1,0 +1,4 @@
+name: TimerLive
+version: '1.0-SNAPSHOT'
+main: oorg.example.timerlive.TimerLive
+api-version: '1.16'
